@@ -57,4 +57,8 @@ public class Persona {
 	double estatura = 1.80;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 	int totalCoches = 2;
 	
-}
+	
+		}
+              	
+	
+	
