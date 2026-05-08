@@ -29,7 +29,7 @@ public class Persona {
 	 * coecta todos los comentarios que encuentre en este formato y crea un
 	 * documento
 	 */
-	/**
+	/**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
 	 **
 	 * CONCEPTO DE VARIABLE:
 	 * 
@@ -49,12 +49,12 @@ public class Persona {
 	 * se almacenen en ella cadenas de caracteres, es decir, letras de la A a la Z
 	 * mayusculas y minusculas, porque antes del nombre de la variable (nombre)
 	 * hemos puesto el tipo de datos String que indica que la variable solamente
-	 * puede almacenar valores encerrados entre comillas dobles
-	 */
+	 * puede almacenar valores encerrados entre comillas dobles                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+	 */                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
 
 	String nombre = "Susana";
 	String primerApellido = "Martinez";
-	double estatura = 1.80;
+	double estatura = 1.80;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 	int totalCoches = 2;
 	
 }
