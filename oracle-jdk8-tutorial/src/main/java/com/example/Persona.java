@@ -26,7 +26,7 @@ public class Persona {
 	/**
 	 * comentario en formato de Java doc . La importacia de escribir los comentarios
 	 * en este formato, es que existe una herramienta que se llama Java doc quwe
-	 * coecta todos los comentarios que encuentre en este formato y crea un
+	 * conecta todos los comentarios que encuentre en este formato y crea un
 	 * documento
 	 */
 	/**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
@@ -56,6 +56,10 @@ public class Persona {
 	String primerApellido = "Martinez";
 	double estatura = 1.80;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 	int totalCoches = 2;
+	Genero genero;
+			
+	
+	
 	
 	
 		}
