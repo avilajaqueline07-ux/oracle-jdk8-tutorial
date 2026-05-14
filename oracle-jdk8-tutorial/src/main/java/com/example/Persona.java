@@ -14,7 +14,7 @@ package com.example;
  * tioenen que estar contenidos dentro de alguna clase 
  * La plantilla es una estructura Muerta hasta que se utiliza en el metodo main de la clase App
  * La clase, ademas de ser una plantilla sirve como tipo de dato*/
-public class Persona {
+public class Persona extends Object {
 
 	// a continiacion vamos a especificar o definir lo que caracteriza a una
 	// persona, que se le llama de cualquiera de las forormas
@@ -52,17 +52,32 @@ public class Persona {
 	 * puede almacenar valores encerrados entre comillas dobles                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 	 */                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
 
+	
+	
+	/*Creando objeto Persona */
+	public Persona() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+	
 	String nombre = "Susana";
 	String primerApellido = "Martinez";
 	double estatura = 1.80;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 	int totalCoches = 2;
 	Genero genero;
 			
-	
-	
-	
-	
-		}
+	public Persona(String nombre, String primerApellido, double estatura){
+		super();
+		this.nombre= nombre;
+		this.primerApellido= primerApellido;
+		this.estatura= estatura;
+		
+		
+		
+	}
+
+	}
               	
 	
 	
