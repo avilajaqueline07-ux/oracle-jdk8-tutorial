@@ -67,6 +67,12 @@ public class Persona extends Object {
 	int totalCoches = 2;
 	Genero genero;
 			
+	
+	// El modificador final impide que se pueda cambiar el valor de una variable, 
+	// por lo cual se convierte una variable a una constante.
+	
+	static final String PAIS = "España";
+	
 	public Persona(String nombre, String primerApellido, double estatura){
 		super();
 		this.nombre= nombre;
