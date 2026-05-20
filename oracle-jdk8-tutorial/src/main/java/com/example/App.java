@@ -4,7 +4,7 @@ o atributos de la clase, como los metodos o funciones miembros de la clase, sola
  pueden existir en El Plano de las Clases o en El Plano de las Instancias
  ¿Que quiere decir que un elemento vive en El Plano de las Instancias? */
 
- /* Quiere decir que para el elemento exista tiene que ser a traves de un objeto o una 
+/* Quiere decir que para el elemento exista tiene que ser a traves de un objeto o una 
 * instancia de la clase que lo contiene*/
 
 /*¿Que quiere decir que un elemento vive en El Plano de las Clases ?
@@ -22,57 +22,72 @@ package com.example;
 
 public class App {
 
-	// la variable siiguiente es la variable de instancia porque no lleva el modificador estatic
+	// la variable siiguiente es la variable de instancia porque no lleva el
+	// modificador estatic
 
-	
-	// el codigo anterior esta bien , pero es exsecivo, porque declarar una variable 
-	// para solo utilizarlo una vez es mala practica de programacion 
+	// el codigo anterior esta bien , pero es exsecivo, porque declarar una variable
+	// para solo utilizarlo una vez es mala practica de programacion
 
-
-	
-  
 	int variable1 = 5;
-	
-	// La siguiente variable es de Clase porque lleva delante el modificador static 
-	 
+
+	// La siguiente variable es de Clase porque lleva delante el modificador static
+
 	static double salario = 3500.25;
- 
-	
-public static void main(String[] args) {
-	
-	
-	// Imprimir el valor de la variable o campo de la clase, variable1
-	
-	App app =new App();
-	
-	System.out.println(app.variable1);
 
-	
-	System.out.println(new App().variable1);
-	
- /* A la variable salario puedo acceder sin hacer nada en absoluto, porque 
-* es static y desde un metodo static, como es el metodo main puede acceder a
-* la misma sin ningun codigo adicional */
-		
-	System.out.println(salario);
-	
+	public static void main(String[] args) {
 
-/* ¿Como acceder a una variable static que esta declarada en otra clase, como
-* podria ser la clase Persona? 
-* 
-* Utilizando el nombre de la clase como prefijo
-* 
-* Y para ejemplificar sopongamos que tenemos una variable, que es una constante,
-* en la clase Persona, para que todas las personas creadas sean del mismo pais */
-	
-	System.out.println("El pais de todas las variables es:"+Persona.PAIS);
-	
-	/* Que los enum son eminentemente estaticos, por este motivo, las constantes
-	* de un tipo enum se prefijan con el nombre del enumerable */
-	
-System.out.println("El genero de la persona es:"+Genero.HOMBRE);
-}
+		// Imprimir el valor de la variable o campo de la clase, variable1
 
+		App app = new App();
 
+		System.out.println(app.variable1);
 
+		System.out.println(new App().variable1);
+
+		/*
+		 * A la variable salario puedo acceder sin hacer nada en absoluto, porque es
+		 * static y desde un metodo static, como es el metodo main puede acceder a la
+		 * misma sin ningun codigo adicional
+		 */
+
+		System.out.println(salario);
+
+		/*
+		 * ¿Como acceder a una variable static que esta declarada en otra clase, como
+		 * podria ser la clase Persona?
+		 * 
+		 * Utilizando el nombre de la clase como prefijo
+		 * 
+		 * Y para ejemplificar sopongamos que tenemos una variable, que es una
+		 * constante, en la clase Persona, para que todas las personas creadas sean del
+		 * mismo pais
+		 */
+
+		System.out.println("El pais de todas las variables es:" + Persona.PAIS);
+
+		/*
+		 * Que los enum son eminentemente estaticos, por este motivo, las constantes de
+		 * un tipo enum se prefijan con el nombre del enumerable
+		 */
+
+		System.out.println("El genero de la persona es:" + Genero.HOMBRE);
+
+// demostrando  el modificador de acceso packge private (privado del paquete)
+
+		Persona persona1 = new Persona();
+		System.out.println(persona1.nombre);
+
+		/* Demostrando el modificador de acceso private */
+
+//system.out.println(persona1.primerApellido); // 
+
+		System.out.println(persona1.getPrimerApellido());
+
+//Cambiar el valor de la variable primerApellido, que es privada
+		persona1.setPrimerApellido("Perez");
+
+//Comprobando que el valor de la variable primerApellido ha sido cambiado
+		System.out.println(persona1.getPrimerApellido());
+
+	}
 }
